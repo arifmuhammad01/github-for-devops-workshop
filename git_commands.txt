@@ -1,0 +1,6 @@
+git init
+git status
+git add .
+git commit -m "added testing .py"
+git rm --cached 
+git restore
